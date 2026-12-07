@@ -1,9 +1,6 @@
-#include <iostream>
-#include <vector>
+#include "common.h"
 #include <queue>
 #include <functional>
-
-using namespace std;
 
 // MATERI 7: MINIMUM SPANNING TREE (Prim) - Perencanaan Jalur Shuttle Bus Minimum (Titik 0-9)
 void mstPrim(const vector<vector<pair<int, int>>>& graf) {
