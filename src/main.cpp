@@ -544,7 +544,7 @@ void dijkstra(int tujuan) {
 
 void menuShortestPath() {
     int tujuan;
-    cout << "\n--- Fitur 6: Rute Terpendek & Biaya Transportasi (Dijkstra) ---\n";
+    cout << "\n--- Rute Terpendek & Biaya Transportasi ---\n";
     cout << "Masukkan titik tujuan wisata (1-9): ";
     cin >> tujuan;
 
@@ -572,7 +572,7 @@ void mstPrim(const vector<vector<pair<int, int>>>& graf) {
         pq.push({edge.second, {0, edge.first}});
     }
 
-    cout << "\n--- JALUR SHUTTLE BUS MINIMUM (MST - ALGORITMA PRIM) ---\n";
+    cout << "\n--- JALUR SHUTTLE BUS MINIMUM  ---\n";
     int countEdge = 0;
     while (!pq.empty() && countEdge < 9) {
         int w = pq.top().first;
@@ -609,13 +609,13 @@ int main() {
         cout << "\n======================================================\n";
         cout << "         NUSANTARA TOUR & TRAVEL (VERSI B)            \n";
         cout << "======================================================\n";
-        cout << "1. Urutkan Paket Wisata (Kategori & Harga - Sorting)\n";
-        cout << "2. Cari Detail Paket Berdasarkan ID (Hash Table)\n";
-        cout << "3. Cari Paket Berdasarkan Nama / Harga (Searching)\n";
-        cout << "4. Manajemen Keranjang Booking & Riwayat (Array & Hash)\n";
-        cout << "5. Simulasi Urutan Kunjungan Wisata (BFS & DFS)\n";
-        cout << "6. Hitung Rute Terpendek & Biaya Transportasi (Dijkstra)\n";
-        cout << "7. Perencanaan Jalur Shuttle Bus Wisata (MST Prim)\n";
+        cout << "1. Urutkan Paket Wisata (Kategori & Harga)\n";
+        cout << "2. Cari Detail Paket Berdasarkan ID\n";
+        cout << "3. Cari Paket Berdasarkan Nama / Harga\n";
+        cout << "4. Manajemen Keranjang Booking & Riwayat\n";
+        cout << "5. Simulasi Urutan Kunjungan Wisata\n";
+        cout << "6. Hitung Rute Terpendek & Biaya Transportasi\n";
+        cout << "7. Perencanaan Jalur Shuttle Bus Wisata\n";
         cout << "0. Keluar\n";
         cout << "======================================================\n";
         cout << "Pilih menu (0-7): ";
