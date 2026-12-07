@@ -1,8 +1,8 @@
 #include "common.h"
 
 
-// MATERI 1 & 3: SORTING & SEARCHING - Paket Wisata
-// Catatan: struct PaketWisata harus sudah dideklarasikan (ikuti kesepakatan dengan ketua).
+//  1 & 3: SORTING & SEARCHING - Paket Wisata
+
 
 // FITUR 1: Urutkan paket berdasarkan Kategori (A-Z), lalu Harga
 void sortingPaket(const vector<PaketWisata>& paket_wisata, bool reverseHarga = false) {
