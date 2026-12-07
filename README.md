@@ -1,6 +1,6 @@
 ﻿# UAS-StrukturData_Hengkertzy
 
-## Nama Kelompok: Hengkertzy
+### Nama Kelompok: Hengkertzy
 
 #Nama Anggota Kelompok: 
 1. Debora Graselia Pasaribu (251401010)
