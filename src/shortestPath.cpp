@@ -1,6 +1,7 @@
+#include "common.h"
+
 // 6. Hitung Rute Terpendek & Biaya Transportasi (Materi: Shortest Path)
 void dijkstra(int tujuan) {
-    // Validasi titik tujuan
     if (tujuan < 1 || tujuan > 9) {
         cout << "Titik tujuan tidak valid (pilih 1-9).\n";
         return;
@@ -31,7 +32,6 @@ void dijkstra(int tujuan) {
         }
     }
 
-    // Menyusun rute dari tujuan kembali ke titik 0
     vector<int> rute;
     for (int v = tujuan; v != -1; v = prev[v]) rute.push_back(v);
     reverse(rute.begin(), rute.end());
