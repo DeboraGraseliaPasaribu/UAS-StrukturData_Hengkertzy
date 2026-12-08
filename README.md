@@ -22,3 +22,4 @@ Nusantara Tour & Travel adalah aplikasi berbasis terminal (command-line interfac
 7. Perencanaan Jalur Shuttle Bus Minimum (Minimum Spanning Tree — Algoritma Prim): Merancang jaringan rute shuttle bus keliling yang menghubungkan seluruh titik wisata (0–9) dengan total jarak tempuh seminimal mungkin menggunakan priority queue.
 
 ### Link Presentasi Youtube: 
+https://youtu.be/W9jxuH2TSHg?si=7F3cYZnbP2oZEgB5
